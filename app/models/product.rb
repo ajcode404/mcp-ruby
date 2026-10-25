@@ -1,3 +1,3 @@
 class Product < ApplicationRecord
-    validates :name, presense: true
+  validates :name, presence: true
 end
